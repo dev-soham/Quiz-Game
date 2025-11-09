@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the capital of India?",
+    "options": ["A. Mumbai", "B. Delhi", "C. Kolkata", "D. Chennai"],
+    "answer": "B"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["A. Earth", "B. Venus", "C. Mars", "D. Jupiter"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the smallest prime number?",
+    "options": ["A. 0", "B. 1", "C. 2", "D. 3"],
+    "answer": "C"
+  },
+  {
+    "question": "Who wrote the play 'Romeo and Juliet'?",
+    "options": ["A. William Shakespeare", "B. Leo Tolstoy", "C. Charles Dickens", "D. Mark Twain"],
+    "answer": "A"
+  },
+  {
+    "question": "What gas do plants absorb from the atmosphere?",
+    "options": ["A. Oxygen", "B. Nitrogen", "C. Carbon Dioxide", "D. Hydrogen"],
+    "answer": "C"
+  }
+]
